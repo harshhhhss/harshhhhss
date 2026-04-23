@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Harsh Singh
 
-💻 Aspiring Full-Stack Developer | Building real-world projects  
+💻 Aspiring Full-Stack Developer | DSA Leaner
 
 ---
 
